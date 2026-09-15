@@ -1,9 +1,9 @@
-interactive job
+run an interactive job
 ```bash
 srun -p general-cpu -c 4 -J my_job_name -A engr-lab-piname --pty /bin/bash
 ```
 
-submit batch job
+submit batch jobs
 ```bash
 #!/bin/bash
 #SBATCH -p general-cpu
