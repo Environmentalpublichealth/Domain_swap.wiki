@@ -4,7 +4,7 @@ Another way to log in is through your terminal. Two terminal applications [iTerm
 
 To log in, we do 
 ```bash
-ssh netID@ssh3-shell.engr.wustl.edu
+ssh netID@ssh-shell-3.engr.wustl.edu
 ```
 Replace 'netID' with your own ID, and it will pop up a prompt to ask you enter password. The password should be your netID log in password. It won't show up any ***** or letters when typing, as a protection mechanism, but once you start typing, it is recording the password. 
 
