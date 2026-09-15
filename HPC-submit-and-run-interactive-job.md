@@ -1,9 +1,15 @@
+Working route
+```bash
+/engrfs/project/joshua.yuan/Haina
+```
+
 run an interactive job
 ```bash
 srun -p general-cpu -c 4 -J my_job_name -A engr-lab-piname --pty /bin/bash
 ```
 
-submit batch jobs
+
+submit batch jobs (direct to the folder where the file will be generated when doing a job submit!)
 ```bash
 #!/bin/bash
 #SBATCH -p general-cpu
